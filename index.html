@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Кто спрятал «Динь»? День 4</title>
+<title>Тайна притихшего леса День 4</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800&display=swap">
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -106,6 +106,7 @@ button{font-family:inherit;font-weight:800;color:inherit;cursor:pointer}
 .hint.clamp.open{max-height:none}
 .hint.clamp.open::after{content:"свернуть ▴"}
 .plan{background:#fff;border:3px solid #A9D6E5;border-radius:16px;padding:10px 14px;font-size:15px;line-height:1.4}.plan b{display:block;margin-bottom:2px;color:#44607C}.plan ol{margin:0;padding-left:20px}.plan li{margin:3px 0}
+.brand{margin-top:14px;padding:6px 0 10px;text-align:center;font-size:12px;line-height:1.35;color:#6B7F99;letter-spacing:.02em}.brand b{display:block;font-size:13px;letter-spacing:.14em;color:#44607C}
 /* рамка вплотную к картинке */
 .card.big{width:auto!important;max-width:min(calc(100vw - 40px),470px);height:auto!important;aspect-ratio:auto;align-self:center;display:flex;background:transparent}
 .card.big img{width:auto;height:auto;max-width:min(calc(100vw - 46px),464px);max-height:min(46vh,380px);object-fit:contain;background:none;display:block}
@@ -235,11 +236,11 @@ function shell(){
 function go(i){ stopAll(); cur=i; shell(); screens[cur].enter(); }
 function start(){
   stopAll(); cur=0;
-  app.innerHTML='<div class="start"><img class="din" style="width:110px;margin-bottom:-6px" src="'+I("din_happy")+'" alt="Динь"><h1>Кто спрятал «Динь»?</h1><div class="sub">День 4. Варежка без пары</div>'+
+  app.innerHTML='<div class="start"><img class="din" style="width:110px;margin-bottom:-6px" src="'+I("din_happy")+'" alt="Динь"><h1>Тайна притихшего леса</h1><div class="sub">День 4. Варежка без пары</div>'+
   '<div class="plan"><b>План дня</b><ol><li>Задание 1: развитие зрительного гнозиса и анализа, активного словаря</li><li>Задание 2: развитие понимания сложных инструкций, речеслуховой памяти</li><li>Задание 3: развитие фонематического восприятия</li></ol></div>'+
   '<div class="note">Включите звук. Выбирайте уровень по речи ребёнка, а не только по возрасту.</div>'+
   LEVELS.map(function(l,i){return '<button class="btn pri lvlbtn" data-l="'+i+'"><span>'+l.t+'<small>'+l.s+'</small></span><span>›</span></button>';}).join("")+
-  '</div>';
+  '<div class="brand"><b>LOGOPLAN</b>Логопедическая студия Анастасии Лехман</div></div>';
   [].forEach.call(app.querySelectorAll(".lvlbtn"),function(b){ b.onclick=function(){ lvl=+b.dataset.l; ctx(); screens=buildScreens(); go(0); }; });
 }
 function finish(){
